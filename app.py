@@ -28,8 +28,8 @@ APP_ENV = os.environ.get("APP_ENV", "local")
 app = FastAPI(title="Server Inventory API", version="1.0.0")
 
 servers = {
-    1: {"id": 1, "name": "web-01", "ip": "10.0.0.11", "env": "prod"},
-    2: {"id": 2, "name": "db-01", "ip": "10.0.0.21", "env": "prod"},
+    1: {"id": 1, "name": "web-0001", "ip": "10.0.0.11", "env": "prod"},
+    2: {"id": 2, "name": "db-0001", "ip": "10.0.0.21", "env": "prod"},
 }
 
 
